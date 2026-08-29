@@ -1,0 +1,11 @@
+torch
+torchvision
+numpy
+pillow
+matplotlib
+scikit-learn
+tqdm
+pandas
+torchsummary
+requests
+tqdm
